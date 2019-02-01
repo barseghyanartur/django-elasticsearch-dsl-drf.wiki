@@ -1,4 +1,4 @@
-Sites using this package:
+Sites using this package (that I'm aware of):
 
 - [CLEO](http://cleo.aincient.org/) - search over 30,000 ancient Egyptian objects from multiple international collections by text, image, and location in Dutch and English.
 - [NPO Pitch](https://npopitch.nl/) - NPO Pitch module is intended for broadcasters and television producers to offer new program proposals.
