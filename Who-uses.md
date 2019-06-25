@@ -5,3 +5,4 @@ Sites using this package (that I'm aware of):
 - [European Environmental Agency (EEA)](https://github.com/eea/fise.nfi.search/)
 - [Refine.bio](https://www.refine.bio/) - harmonizes petabytes of publicly available biological data into ready-to-use datasets for cancer researchers and AI/ML scientists.
 - [Pharmacokinetics database](http://pk-db.com/) - data base for the standardized storage of clinical and experimental data sets from pharmacokinetics studies.
+- [Harvard Library Innovation Laboratory](https://lil.law.harvard.edu/) for the [Caselaw Access Project](https://case.law/) - expands public access to U.S. law.
