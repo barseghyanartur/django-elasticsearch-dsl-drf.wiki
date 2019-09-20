@@ -1,9 +1,4 @@
-### Elasticsearch 2.x
+At the moment (of writing - 2019-09-20) codebase is fully compatible with Elasticsearch 6.x and 7.x.
 
-At the moment (of writing - 2018-07-28) codebase is fully compatible with Elasticsearch 2.x, 5.x and 6.x.
+For older versions pick earslier releases. See [CHANGELOG.rst](https://github.com/barseghyanartur/django-elasticsearch-dsl-drf/blob/master/CHANGELOG.rst) for additional information.
 
-Forced dropping of 2.x branch is not planned at all (2.x will be supported as long as it's possible).
-
-However, have in mind that 2.x branch has been [officially deprecated as of 2018-02-28](https://www.elastic.co/support/eol). Consider to upgrade to at least 5.x ASAP.
-
-Additionally, since Elasticsearch develops rapidly, support for extremely useful features (that are missing in 2.x or even 5.x) might be added along the way.
